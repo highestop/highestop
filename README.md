@@ -1,5 +1,7 @@
 # Welcome 👋
 
+*Nothing for now.*
+
 <!-- @hidden -->
 <!--
 ## 🛠️ Technologies
@@ -76,10 +78,10 @@
   <code><img width="50" src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/macos.png" alt="macOS" title="macOS"/></code>
   <code><img width="50" src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/ios.png" alt="iOS" title="iOS"/></code>
 </div>
--->
 
 ## 🌟 Contributes
 
 *Contributes are hidden due to user profile privacy setting.*
 
 [![activity graph](https://github-readme-activity-graph.vercel.app/graph?username=highestop&bg_color=1a1a1a&color=747474&line=1076a7&point=ffffff&area=true&hide_border=true&hide_title=true&custom_title=)](https://github.com/ashutosh00710/github-readme-activity-graph)
+-->
