@@ -1,6 +1,6 @@
 # Hi, I'm Highestop
 
-A collection of published web projects, interactive experiments, and native macOS utilities.
+Here are some small websites and apps I've built. Hope you enjoy them!
 
 ## Web Projects
 
