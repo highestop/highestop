@@ -6,6 +6,7 @@ Here are some small websites and apps I've built. Hope you enjoy them!
 
 | Project | Description | Live | Source |
 | --- | --- | --- | --- |
+| **Token Burn** | Single-file AI subscription tier match-3 and billing simulator featuring 7 provider chips, PLUS/PRO/ULTRA/MAX combos, Web Audio synth, and shareable API invoices. | [GitHub Pages](https://highestop.github.io/token-burn/) | [GitHub](https://github.com/highestop/token-burn) |
 | **Christmas Tree Stardust** | Interactive 3D Christmas tree under a moving aurora that bursts into gifts and gathers into a beating heart, with a live music box playing "Silent Night". | [GitHub Pages](https://highestop.github.io/christmas-tree-stardust/) | [GitHub](https://github.com/highestop/christmas-tree-stardust) |
 | **Aurora Mirrors** | Browser-based optical reflection puzzle game featuring 3 classic 5×6 levels and a timed 6×7 Solstice Prism challenge. | [Okou Site](https://aurora-mirrors-solstice.okou.app/) | Private |
 | **Font Specimen** | Preview Latin and Chinese typefaces side by side on a real Markdown page across body text and code. | [GitHub Pages](https://highestop.github.io/font-specimen/) | [GitHub](https://github.com/highestop/font-specimen) |
