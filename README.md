@@ -17,6 +17,7 @@ Here are some small websites and apps I've built. Hope you enjoy them!
 
 | Project | Description | Live | Source |
 | --- | --- | --- | --- |
+| **Dota 2 Replay Pass** | Native macOS menu bar app that shows your local Dota 2 replays as tickets, with lineups, items, results, and share posters. | — | [GitHub](https://github.com/highestop/dota2-replay-pass) |
 | **Remindow** | Native macOS menu bar companion for Apple Reminders. | [GitHub Pages](https://highestop.github.io/remindow/) | [GitHub](https://github.com/highestop/remindow) |
 | **RouteLens** | Native macOS menu bar app and CLI toolkit for local network diagnostics, multi-source public IP exits, and end-to-end domain path tracing. | — | [GitHub](https://github.com/highestop/route-lens) |
 | **Codex Storage** | Native macOS menu bar utility for auditing Codex storage and safely cleaning archived sessions, temporary work, and caches. | — | [GitHub](https://github.com/highestop/codex-storage) |
